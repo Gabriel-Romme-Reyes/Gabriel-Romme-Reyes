@@ -12,4 +12,4 @@ Backend systems, real-time messaging infrastructure, and self-hosted LLM pipelin
 - **≥229 unique messages / min (`0` dead letters)** — gateway, WebSocket ingestion, Pub/Sub normalization, Redis read models, and SSE delivery
 
 #### Public Reference Code
-- **[`chat-automation`](https://github.com/Gabriel-Romme-Reyes/chat-automation)** — Clean-room Python / FastAPI / PostgreSQL reference implementation of a split **Policy Brain + Voice Writer** 1-to-1 messaging engine with fail-closed human-takeover locks, `SKIP LOCKED` transactional outbox, and deterministic SHA-256 A/B holdouts.
+- **[`chat-automation`](https://github.com/Gabriel-Romme-Reyes/transactional-ai-agent-outbox)** — Clean-room Python / FastAPI / PostgreSQL reference implementation of a split **Policy Brain + Voice Writer** 1-to-1 messaging engine with fail-closed human-takeover locks, `SKIP LOCKED` transactional outbox, and deterministic SHA-256 A/B holdouts.
